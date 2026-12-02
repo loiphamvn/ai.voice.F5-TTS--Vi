@@ -1,0 +1,4 @@
+torch==2.5.1
+torchaudio==2.5.1
+transformers<5
+f5-tts==1.2.0
